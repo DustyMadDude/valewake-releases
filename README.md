@@ -1,35 +1,57 @@
-# Valewake
+<p align="center">
+  <img src="art/banner.png" width="840" alt="Valewake. A light rises from an old well, inside a ring of runes, over a sleeping town. An old magic is waking.">
+</p>
 
-A living medieval fantasy RPG for the **Xteink X4 Pro** e-reader. Magic left the world 300 years ago. Now it is coming back.
+<p align="center">
+  <i>Three hundred years ago, magic left the world.<br>
+  Nobody saw it go. Tonight, somebody will see it come back.</i>
+</p>
 
-<img src="cover.png" alt="The cover of Valewake: an old black book, with a light rising from a well inside a ring of runes" width="260">
+<p align="center">
+  A living medieval fantasy RPG for the <b>Xteink X4 Pro</b> e-reader
+</p>
 
-## The game
+<h2 align="center"><img src="art/chapter-1.png" width="840" alt="The first chapter: The Tale"></h2>
 
-You read it like a book and play it like an RPG. Mostly text, with ink drawings and choices on every page.
+**Valewake is a book that plays back.** You read it by the fire, page by page, in ink and paper. But on every page the next step is yours.
 
-The town of Oakmere is being built to live its own life. People have their own days, prices follow what happens, and your neighbours remember what you did.
+There is a town called **Oakmere**, and it is learning to live without you. The smith wakes before the sun. Bread grows dear when the roads grow dark. And when you do somebody a kindness, or a wrong, the town remembers it longer than you do.
 
-**The world is not open yet.** The public version has the cover, the menu and updates over Wi-Fi. The game itself is still being made, and will come as an update.
+<h2 align="center"><img src="art/chapter-2.png" width="840" alt="The second chapter: The Folk of Oakmere"></h2>
 
-## Versions
+<p align="center">
+  <img src="art/folk.png" width="840" alt="Four ink portraits: Mira of the inn, Bram of the forge, Osric of the stall and Hobb of the watch">
+</p>
 
-| Version | What is in it |
-|---|---|
-| [0.3.1](https://github.com/DustyMadDude/valewake-releases/releases/tag/v0.3.1), newest | Book cover, menu, Wi-Fi setup, signed online updates |
+<p align="center"><i>They have their own days, their own troubles, and their own opinion of you.</i></p>
 
-## Update
+<h2 align="center"><img src="art/chapter-3.png" width="840" alt="The third chapter: The Book So Far"></h2>
 
-If Valewake is already on your device: **Settings, Check for Updates**. It finds new versions here by itself. Every file is signed, and the device refuses one that is not.
+**The book is still sealed.** The public version has the cover, the menu and the way for new pages to arrive. The world itself is still being written, and will come as an update.
 
-## Before you install
+| | Version | What it holds |
+|:---:|---|---|
+| ✦ | [**0.3.1**](https://github.com/DustyMadDude/valewake-releases/releases/tag/v0.3.1), the newest | The cover, the menu, Wi-Fi setup, and signed updates over the air |
 
-- Only for the X4 Pro. Do not use it on another device.
-- This is an early version, and it replaces the reading software in one of the device's two slots.
-- Many X4 Pro units are locked over USB. On a locked unit, a bad install may not be repairable. Install it only if you accept that risk.
+<h2 align="center"><img src="art/chapter-4.png" width="840" alt="The fourth chapter: New Pages"></h2>
 
-## About this repository
+If the book is already on your device, new pages find their own way to it:
 
-It holds the finished files only. The game's code is not here.
+> **Settings** ✦ **Check for Updates**
 
-Device code builds on CrossPoint and the FreeInk SDK, both under the MIT licence. The CrossPoint licence is with each release.
+Every file carries a seal, a digital signature. If the seal is not ours, the device refuses the file.
+
+<h2 align="center"><img src="art/chapter-5.png" width="840" alt="The fifth chapter: A Warning"></h2>
+
+This part is no fairy tale. Read it before you install.
+
+- **Only for the Xteink X4 Pro.** Do not use it on any other device.
+- **This is an early version.** It replaces the software in one of the device's two slots.
+- **Many X4 Pro units are locked over USB.** On a locked unit, a bad install may not be repairable. Install it only if you accept that risk.
+
+<p align="center"><img src="art/end.png" width="840" alt=""></p>
+
+<p align="center">
+  <sub>This repository holds the finished files only. The game's code is not here.<br>
+  Device code builds on CrossPoint and the FreeInk SDK, both under the MIT licence. The CrossPoint licence is with each release.</sub>
+</p>
